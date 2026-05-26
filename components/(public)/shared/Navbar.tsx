@@ -75,18 +75,18 @@ export default function Navbar() {
                     ))}
                 </div>
             </div>
-            <nav className="sticky top-0 z-50 shadow flex justify-between w-11/12 mx-auto py-2">
+            <nav className="sticky top-0 z-50 shadow flex justify-between w-11/12 mx-auto py-2 md:py-4">
                 <div className="flex justify-between items-center w-11/12 mx-auto">
                     {/* Logo */}
                     <Link href="/" className="flex items-center gap-2 group">
-                        <div className="relative w-16 h-full shrink-0">
+                        <div className="relative w-24 md:w-32 h-full shrink-0">
                             <Image
                                 src="/logo/long_logo.png"
                                 alt="Logo"
                                 width={112}
                                 height={112}
                                 sizes="112px"
-                                className="w-28 h-auto object-left object-contain mb-4"
+                                className="w-36 h-auto object-left object-contain"
                                 style={{ width: "112px", height: "auto" }}
                             />
                         </div>

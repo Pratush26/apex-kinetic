@@ -89,7 +89,7 @@ export default function Banner({
       <div className="absolute bottom-5 left-5 w-8 h-8 border-b-2 border-l-2 border-primary/40" aria-hidden="true" />
 
       {/* ── Decorative: Diagonal Power Slashes ── */}
-      <div className="absolute top-0 right-16 w-[2px] h-40 bg-primary/50 rotate-[18deg] origin-top" aria-hidden="true" />
+      <div className="absolute top-0 right-16 w-0.5 h-40 bg-primary/50 rotate-[18deg] origin-top" aria-hidden="true" />
       <div className="absolute top-0 right-24 w-px h-28 bg-primary/25 rotate-[18deg] origin-top" aria-hidden="true" />
       <div className="absolute top-0 right-10 w-px h-20 bg-primary/20 rotate-[18deg] origin-top" aria-hidden="true" />
 
@@ -100,7 +100,7 @@ export default function Banner({
       >
         <div className="h-px w-5 bg-primary" />
         <div className="h-px w-3 bg-primary/50" />
-        <div className="h-px flex-1 bg-white/[0.04]" />
+        <div className="h-px flex-1 bg-white/4" />
       </div>
 
       {/* ── Decorative: Dot grid — fades left from right edge ── */}
@@ -169,7 +169,7 @@ export default function Banner({
         <div ref={separatorRef} className="flex items-center gap-3 my-6">
           <div className="h-[3px] w-14 bg-primary rounded-full" />
           <div className="h-[3px] w-4 bg-primary/40 rounded-full" />
-          <Separator className="flex-1 bg-white/[0.08] h-px" />
+          <Separator className="flex-1 bg-white/8 h-px" />
         </div>
 
         {/* Subtitle */}
